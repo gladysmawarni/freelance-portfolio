@@ -1,6 +1,7 @@
 // app/layout.js
 import { Analytics } from "@vercel/analytics/next";
 import { GOOGLE_FONTS_URL } from "@/styles/portfolio.styles";
+import { Analytics } from "@vercel/analytics/next";
 
 export default function RootLayout({ children }) {
   return (
