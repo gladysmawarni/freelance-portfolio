@@ -77,8 +77,3 @@ The dashboard is a quick-view layer, not the end goal. The company needed the da
 ![Overview page with KPI cards and trend lines](/projects/macro/powerbi.png)
 
 KPI cards compare each country's **latest value** against its **long-run average** for GDP growth, inflation, and unemployment. Trend lines show real GDP growth and inflation over time, with forecast years clearly separated from actuals.
-
-![Country comparison](/projects/macro/powerbi2.png)
-**Country Comparison**
-- Bar chart: average value by country, so countries can be compared on the same indicator
-- Ribbon chart: ranks countries by year-over-year change over the last 5 years
