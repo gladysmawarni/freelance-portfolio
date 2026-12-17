@@ -63,7 +63,6 @@ export const HOME = {
     { label: "Snowflake", icon: "snowflake"},
     { label: "Pinecone", icon: "pinecone"},
     { label: "GCP", icon: "gcp"},
-    { label: "make.com", icon: "make"},
     
   ],
   recommendations: RECOMMENDATIONS,
